@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erick Flores - Civil Engineer & Data Scientist</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 20px;
+            object-fit: cover;
+            background-color: #2980b9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 60px;
+            margin: 0 auto 20px;
+        }
+        
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .header-content p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .contact-info {
+            margin-top: 20px;
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2c3e50;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #3498db;
+            margin: 10px auto;
+        }
+        
+        /* About Section */
+        #about {
+            background-color: white;
+        }
+        
+        /* Skills Section */
+        #skills {
+            background-color: #f9f9f9;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .skill-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            flex: 1 1 300px;
+            transition: transform 0.3s ease;
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .skill-card h3 {
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+        
+        /* Experience Section */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 4px;
+            height: 100%;
+            background: #3498db;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+            width: 50%;
+            padding: 0 40px;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+        
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Research Section */
+        #research {
+            background-color: white;
+        }
+        
+        .research-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        /* Contact Section */
+        #contact {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+        }
+        
+        .contact-links {
+            margin-top: 20px;
+        }
+        
+        .contact-links a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .contact-links a:hover {
+            color: #3498db;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1a252f;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .timeline:before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 0;
+            }
+            
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="profile-img">EF</div>
+            <div class="header-content">
+                <h1>Erick Flores</h1>
+                <p>Civil Engineer & Data Scientist | Project Controls Specialist</p>
+                <div class="contact-info">
+                    <p>+61 492 437 502 | erick.flores.2358@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>I am a Civil Engineer with extensive experience in managing cost controls and earned value on major infrastructure portfolios exceeding $60B. My professional journey has given me a deep, practical understanding of the challenges in modern construction.</p>
+                
+                <p>Driven by a passion for data science, I pursued a dedicated Diploma in 2023, where I honed my skills in Python (Pandas, NumPy, Matplotlib), advanced Excel modelling, and Power BI to build automated analytics and interactive dashboards.</p>
+                
+                <p>I see a powerful synergy between my hands-on experience with project delivery and my capability to develop data-driven tools for solving complex industry problems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Engineering</h3>
+                    <ul>
+                        <li>Cost Control Management</li>
+                        <li>Earned Value Management</li>
+                        <li>Infrastructure Project Delivery</li>
+                        <li>AACE Standards</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <h3>Data Science</h3>
+                    <ul>
+                        <li>Python (Pandas, NumPy, Matplotlib)</li>
+                        <li>Advanced Excel Modeling</li>
+                        <li>Power BI Dashboards</li>
+                        <li>Data Analytics & Automation</li>
+                    </ul>
+                </div>
+                
+                <div class="skill-card">
+                    <h3>Research Interests</h3>
+                    <ol>
+                        <li>Back to Basis terminal</li>
+                        <li>Artificial Intelligence & Machine Learning</li>
+                        <li>Machine Learning Applications</li>
+                        <li>Data-Driven Decision Making</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Civil Engineer & Project Controls Specialist</h3>
+                        <p>Managed cost controls and earned value on major infrastructure portfolios exceeding $60B. Applied AACE standards and on-site engineering expertise to ensure project success.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Data Science Diploma</h3>
+                        <p>Completed in 2023. Developed skills in Python programming, data analysis, and visualization techniques to build automated analytics and interactive dashboards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Interests Section -->
+    <section id="research">
+        <div class="container">
+            <h2 class="section-title">Research Interests</h2>
+            <div class="research-content">
+               
+                <p>I believe my unique perspective—combining AACE standards and on-site engineering with a data scientist's toolkit—could be valuable for investigations in construction management and data-driven decision-making.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p>I'm always interested in discussing research collaborations and new opportunities.</p>
+            <div class="contact-links">
+                <a href="mailto:erick.flores.2358@gmail.com">Email</a>                
+                <a href="https://www.linkedin.com/in/erick-flores-pmp-ccp-11264612a/" target="_blank">LinkedIn</a>
+                <a href="https://www.youtube.com/@epm-lean5079" target="_blank">youtube</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Erick Flores. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
